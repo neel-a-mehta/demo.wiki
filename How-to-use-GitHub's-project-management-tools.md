@@ -6,10 +6,9 @@ Issues have a lot of fancy features you can use:
 
 * **Ownership**: a good practice is to assign one or more owners to each issue once they agree to take it on, while leaving unassigned issues without owners. This way it's easy for people to see which issues they can pick up.
 * **Labels**: the default set of labels (everything in the picture) is a good starting point, but you can always add more. Prioritization labels (P0, P1, P2...) may be useful here.
-* **Projects**: see below.
-* **Milestones**: see below.
-* **Linked PRs**: see below.
- 
+* **Projects**: Great for managing separate workstreams. See below.
+* **Milestones**: Great for managing sprints. See below.
+* **Linked PRs**: A must-have development practice. See below.
 
 
 # Projects
@@ -43,3 +42,13 @@ Each PR should label one or more issues. (To connect multiple issues, just say, 
 # Non-technical issues
 
 GitHub can also be used to track non-code-related issues (e.g. PM, UX, or design tasks). You may want to affix a `non-technical` label [like in this example](https://github.com/neel-a-mehta/demo/issues/2) to those issues so people know that they can be closed without a PR.
+
+# Milestones
+
+Milestones are great ways to manage work for sprints. The feature is hard to find: go into the Pull Request tab and hit the "Milestones" button. You can set a deadline for the Milestone too (usually the end of the sprint).
+
+Then go into each Issue's page to add it to a Milestone. [Here's an example](https://github.com/neel-a-mehta/demo/issues/6).
+
+As you close Issues, the progress bar on the Milestone page will update. [Here's an example](https://github.com/neel-a-mehta/demo/milestone/1). This makes it easy to see your success at the end of each sprint.
+
+![](https://raw.githubusercontent.com/neel-a-mehta/demo/main/screenshots/49eeRrYmbEJNP2q.png)
