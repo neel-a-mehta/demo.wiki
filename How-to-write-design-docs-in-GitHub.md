@@ -1,6 +1,6 @@
 GitHub isn't the most elegant way to write docs, but it's the best way to do it "out in the open." You just need to do some "hacks."
 
-Suggested workflow:
+# Suggested workflow
 
 1. Make a folder for design docs.
 1. When you want to create a new design doc, make a new branch. [Here's an example.](https://github.com/neel-a-mehta/demo/tree/make-a-doc)
@@ -17,7 +17,7 @@ To make this work, you have to accept certain the norm that latest approved desi
 
 You may want to make labels to differentiate doc-related PRs from "normal code"-related PRs.
 
-## Screenshots
+# Screenshots
 
 Making a PR to add a design doc:
 
