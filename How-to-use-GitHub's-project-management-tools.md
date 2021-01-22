@@ -52,3 +52,14 @@ Then go into each Issue's page to add it to a Milestone. [Here's an example](htt
 As you close Issues, the progress bar on the Milestone page will update. [Here's an example](https://github.com/neel-a-mehta/demo/milestone/1). This makes it easy to see your success at the end of each sprint.
 
 ![](https://raw.githubusercontent.com/neel-a-mehta/demo/main/screenshots/49eeRrYmbEJNP2q.png)
+
+
+# Summary
+
+Here's the best way to map common project management tasks to GitHub:
+
+* Assigning owners / DRIs: use the "Assign" feature of Issues
+* Prioritization: apply P0, P1, P2... labels
+* Sprints: create a new Milestone at the start of each sprint, and assign Issues to it
+* Juggling different workstreams: create a new Project for each (can also use labels)
+* Non-technical tasks: just use a "non-technical" label on the Issue
