@@ -21,3 +21,7 @@ In a PR description, you can say, e.g., "Fixes #3" (where the number is the numb
 This also links the PR to the issue on any associated project boards:
 
 ![](https://raw.githubusercontent.com/neel-a-mehta/demo/main/screenshots/92M22S4fmjcadfS.png)
+
+## Recommendations
+
+Each PR should label one or more issues. (To connect multiple issues, just say, "Fixes #3, fixes #4, fixes #5".) You may want to include this wording in the PR templates so nobody forgets.
