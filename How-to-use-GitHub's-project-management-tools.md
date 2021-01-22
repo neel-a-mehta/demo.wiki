@@ -1,3 +1,17 @@
+# Using all the features of issues
+
+Issues have a lot of fancy features you can use:
+
+![](https://raw.githubusercontent.com/neel-a-mehta/demo/main/screenshots/9pt9uwzYwMAe5wS.png)
+
+* **Ownership**: a good practice is to assign one or more owners to each issue once they agree to take it on, while leaving unassigned issues without owners. This way it's easy for people to see which issues they can pick up.
+* **Labels**: the default set of labels (everything in the picture) is a good starting point, but you can always add more. Prioritization labels (P0, P1, P2...) may be useful here.
+* **Projects**: see below.
+* **Milestones**: see below.
+* **Linked PRs**: see below.
+ 
+
+
 # Projects
 
 You can create Kanban-style boards for each project you're working on. Each issue or PR is a card. GitHub offers automations that move cards between lists as the associated issues get worked on (e.g. move to "done" when the PR is closed).
