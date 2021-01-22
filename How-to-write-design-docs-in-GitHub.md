@@ -1,4 +1,6 @@
-Yes, if you do some "hacks." Suggested workflow:
+GitHub isn't the most elegant way to write docs, but it's the best way to do it "out in the open." You just need to do some "hacks."
+
+Suggested workflow:
 
 1. Make a folder for design docs.
 1. When you want to create a new design doc, make a new branch. [Here's an example.](https://github.com/neel-a-mehta/demo/tree/make-a-doc)
