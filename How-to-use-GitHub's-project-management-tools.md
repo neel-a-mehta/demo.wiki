@@ -55,6 +55,15 @@ As you close Issues, the progress bar on the Milestone page will update. [Here's
 
 ![](https://raw.githubusercontent.com/neel-a-mehta/demo/main/screenshots/49eeRrYmbEJNP2q.png)
 
+# Discussions
+
+Design- or project-related discussions you want to have out in the open can be done with GitHub's native Discussions feature. You have to enable it from the Settings page first, though.
+
+![](https://raw.githubusercontent.com/neel-a-mehta/demo/main/screenshots/8BSu8u2MRxtsurC.png)
+
+## Recommendations
+
+Since Issues are pretty hard to find once they're closed, long-running debates should be held in Discussions instead of in Issues.
 
 # Summary
 
