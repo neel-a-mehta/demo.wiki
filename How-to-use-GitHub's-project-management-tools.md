@@ -25,3 +25,7 @@ This also links the PR to the issue on any associated project boards:
 ## Recommendations
 
 Each PR should label one or more issues. (To connect multiple issues, just say, "Fixes #3, fixes #4, fixes #5".) You may want to include this wording in the PR templates so nobody forgets.
+
+# Non-technical issues
+
+GitHub can also be used to track non-code-related issues (e.g. PM, UX, or design tasks). You may want to affix a `non-technical` label [like in this example](https://github.com/neel-a-mehta/demo/issues/2) to those issues so people know that they can be closed without a PR.
